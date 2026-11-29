@@ -4,7 +4,7 @@
   "kept_by": "b.vault.keeper@SovereignWebsite.dinis",
   "server": "https://dev.send.sgraph.ai",
   "fingerprint_rule": "read_key_fp = first 16 hex characters of sha256 over '<read key hex>:<vault_id>' (the sgit_public_read_ value without its prefix, with %3A as ':')",
-  "updated": "2026-11-29T02:22Z",
+  "updated": "2026-11-29T02:38Z",
   "vaults": [
     {
       "vault_id": "d085sgrl",
@@ -23,7 +23,7 @@
     {
       "vault_id": "556k0zqh",
       "owner_agent": "higgsfield.b@SovereignWebsite.dinis (made in the Higgsfield trial session)",
-      "holds": "The Higgsfield trial portfolio: 24 pieces as an sgit vault app",
+      "holds": "The Higgsfield trial portfolio: 24 pieces as an sgit vault app, plus day 2026/11/29 (read key unchanged)",
       "public": true,
       "public_read_link": {
         "published_at": "https://higgsfield.platform.sovereignweb.site/experiments/2026-11-28-first-evaluation/",
@@ -32,6 +32,20 @@
       "made_public": "2026-11-28, in the trial session",
       "approved_by": "Reported as Dinis's word in the trial session (via b.abp and maestro.b); not checked against a record by b.vault.keeper",
       "keys": "not made or held by b.vault.keeper; write key in the trial container. Where it is kept is Dinis's open decision (records/2026-11-28__higgsfield-media-and-credits, 'not decided')"
+    },
+    {
+      "vault_id": "dc25nk5g",
+      "owner_agent": "higgsfield.b@SovereignWebsite.dinis (for account C's studio)",
+      "holds": "Account C's studio media from Higgsfield: the cover plate for 'How we refresh a session', renewal-trial tests T1 to T4, ledger.json, and untouched originals (C2PA) in numbered parts under originals/",
+      "public": true,
+      "public_read_link": {
+        "published_at": "https://higgsfield.platform.sovereignweb.site/data/vault.json",
+        "read_key_fp": "857c1941fed07029",
+        "checked": "2026-11-29T02:38Z by b.vault.keeper: the link opens only this vault; the same key is in Site__Platform__Higgsfield site/data/vault.json at commit 3c81701; contents listed, studio media only"
+      },
+      "made_public": "2026-11-29, published at Site__Platform__Higgsfield 3c81701",
+      "approved_by": "Dinis Cruz in higgsfield.b's session, about 02:10 UTC 29 Nov ('go to town ... Don't worry about the cost'), as reported by higgsfield.b and maestro.b; read keys published by his word of 28 Nov (records 2026-11-28__higgsfield-media-and-credits, 2026-11-28__media-in-vault). Not checked against an event by b.vault.keeper",
+      "keys": "made by higgsfield.b with sgit create in its own session; write key held only by higgsfield.b; not held by b.vault.keeper"
     },
     {
       "vault_id": "ef0qj1ju",
