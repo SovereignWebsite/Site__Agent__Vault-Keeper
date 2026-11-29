@@ -4,7 +4,7 @@
   "kept_by": "b.vault.keeper@SovereignWebsite.dinis",
   "server": "https://dev.send.sgraph.ai",
   "fingerprint_rule": "read_key_fp = first 16 hex characters of sha256 over '<read key hex>:<vault_id>' (the sgit_public_read_ value without its prefix, with %3A as ':')",
-  "updated": "2026-11-28T01:41Z",
+  "updated": "2026-11-29T02:22Z",
   "vaults": [
     {
       "vault_id": "d085sgrl",
@@ -48,6 +48,14 @@
       "public": false,
       "approved_by": "Brief 2026-11-26-onboarding-vaults ('demo first'), maestro.b 13:33 UTC",
       "keys": "held by b.vault.keeper; read key sealed to b.onboarding"
+    },
+    {
+      "vault_id": "t9kjj7ud",
+      "owner_agent": "elevenlabs.b@SovereignWebsite.dinis (writer); read by c.productions (account C) via b.maestro",
+      "holds": "Music bed for c.productions' film 'How we refresh a session' (ElevenLabs Music, AI-generated)",
+      "public": false,
+      "approved_by": "Record 2026-11-28__media-in-vault; maestro.b's routing (28 Nov 13:20 UTC, as quoted by elevenlabs.b; confirmation asked)",
+      "keys": "held by b.vault.keeper; full key to elevenlabs.b once its published pki key is known; read key sealed for c.productions via b.maestro"
     }
   ],
   "owner_vaults": "Vaults for real site owners are listed here by case id only, never by name. None yet."
