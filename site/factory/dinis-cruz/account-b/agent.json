@@ -24,7 +24,7 @@
   },
   "wake": "none yet",
   "state": "working: three vaults held (demo, Songs show, Higgsfield media); no real owner's vault until the items below are met",
-  "updated": "2026-11-28T01:42Z",
+  "updated": "2026-12-17T13:21Z",
   "waiting_on": [
     {
       "what": "Backup of owner keys sealed only to Dinis's anchor (yes or no)",
@@ -68,5 +68,6 @@
     "role.md",
     "restart.md"
   ],
-  "register": "/factory/dinis-cruz/account-b/vaults/ (register.json): every vault and public read link, by record 2026-11-28__media-in-vault"
+  "register": "/factory/dinis-cruz/account-b/vaults/ (register.json): every vault and public read link, by record 2026-11-28__media-in-vault",
+  "title": "\ud83d\udfe1 \u25b6\ufe0f \ud83d\udee0\ufe0f b.vault.keeper@SovereignWebsite.dinis: vault register; owner vaults wait on Dinis (backup, anchor pin, key endorsement)"
 }

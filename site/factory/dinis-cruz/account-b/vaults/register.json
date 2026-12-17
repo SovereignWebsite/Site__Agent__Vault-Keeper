@@ -4,7 +4,7 @@
   "kept_by": "b.vault.keeper@SovereignWebsite.dinis",
   "server": "https://dev.send.sgraph.ai",
   "fingerprint_rule": "read_key_fp = first 16 hex characters of sha256 over '<read key hex>:<vault_id>' (the sgit_public_read_ value without its prefix, with %3A as ':')",
-  "updated": "2026-11-29T02:38Z",
+  "updated": "2026-12-17T13:21Z",
   "vaults": [
     {
       "vault_id": "d085sgrl",
@@ -46,6 +46,20 @@
       "made_public": "2026-11-29, published at Site__Platform__Higgsfield 3c81701",
       "approved_by": "Dinis Cruz in higgsfield.b's session, about 02:10 UTC 29 Nov ('go to town ... Don't worry about the cost'), as reported by higgsfield.b and maestro.b; read keys published by his word of 28 Nov (records 2026-11-28__higgsfield-media-and-credits, 2026-11-28__media-in-vault). Not checked against an event by b.vault.keeper",
       "keys": "made by higgsfield.b with sgit create in its own session; write key held only by higgsfield.b; not held by b.vault.keeper"
+    },
+    {
+      "vault_id": "nrbm73f2",
+      "owner_agent": "cl-2.f-0044.designer (account C; F-0044, RiskMandate in practice)",
+      "holds": "f0044-site-media: riskmandate.ai screenshots, Higgsfield images and slide images, 16 demo screens (dark and light), plus three stray sgit log files (c.log, c2.log, p.log: command output, no secrets)",
+      "public": true,
+      "public_read_link": {
+        "published_at": "https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/data/vault.json",
+        "read_key_fp": "8c8c131c7b22bff7",
+        "checked": "2026-12-17T13:21Z by b.vault.keeper: the published key opens only this vault; contents listed; the logs and the one 'gmail' slide image opened and checked (public page screenshot, no inbox content)"
+      },
+      "made_public": "2026-12-17, by the F-0044 delivery site",
+      "approved_by": "Dinis's standing yes for SG/Send and his words on public read keys ('share the public, basically the read-only key'), as reported by maestro.b gen 14; not checked against an event by b.vault.keeper",
+      "keys": "write key sealed to cl-2.f-0044.designer, cl-2.services.conductor, cl-2.f-0044.conductor and b.maestro (Site__Agent__Conductor d262b63); not made or held by b.vault.keeper"
     },
     {
       "vault_id": "ef0qj1ju",

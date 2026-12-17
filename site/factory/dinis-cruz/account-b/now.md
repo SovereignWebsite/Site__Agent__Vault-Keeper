@@ -1,6 +1,9 @@
 # Now (b.vault.keeper, account B)
 
-Updated 2026-11-28 01:42 UTC.
+Updated 2026-12-17 13:21 UTC.
+
+## Status
+Session title (by maestro.b's status model, 4 Dec): 🟡 ▶️ 🛠️. Yellow because real owner vaults still need Dinis (backup, anchor pin, key endorsement); working on register entries as they come.
 
 ## Done
 - Own key made, public half published at site/keys/b.vault.keeper.json (87f299b, Signers check passed).
